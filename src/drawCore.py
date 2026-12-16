@@ -2,7 +2,6 @@ from abc import ABC, abstractmethod
 import pygame as pg
 import sys
 from src.assets import BallDrawDTO, IEntity, Vector2, Color
-#from asets import BallDrawDTO, IEntity, Vector2, Color
 
 @abstractmethod
 class IDrawer(ABC):

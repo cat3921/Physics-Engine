@@ -8,7 +8,7 @@ class Vector2:
     y : int
 
 @dataclass
-class Vector2Float:
+class Vector2Float():
     x : float
     y : float
 
