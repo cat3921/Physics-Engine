@@ -8,7 +8,7 @@ class Vector2:
     y : int
 
 @dataclass
-class Vector2Float():
+class Vector2Float:
     x : float
     y : float
 
@@ -40,3 +40,7 @@ class IEntity(ABC):
 @dataclass(frozen=True)
 class BallDrawDTO(DrawDataDTO):
     rad : int
+
+@dataclass(frozen=True)
+class TringleDrawDTO(DrawDataDTO):
+    vertex : tuple[Vector2, Vector2, Vector2]
